@@ -1,0 +1,1 @@
+{"pages":[{"url":"https://outandscout.com/","signup":true,"expect":[{"selector":"form[data-signup]"}]},{"url":"https://outandscout.com/privacy/"},{"url":"https://outandscout.com/support/"}]}
